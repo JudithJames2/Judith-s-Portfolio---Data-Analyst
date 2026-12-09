@@ -21,14 +21,14 @@ The primary objective was to analyze if a participatory budget program with appr
 
 The analysis discovered that overall vote share was fairly even across different demographics even with people with disabilities falling slightly behind.
 
-###### Limitation
+##### Limitation
 As you can tell from the slides the some limitations that show up include no data surrounding where votes are casted as well the fact that the data can only show the votes per project not who voted. This is important because we need to see how the project budget with the most votes funding it matches the need for it. Therefore, a major insight is to keep in mind that vote share isn't the same as fairness.
 
 ## Problem Statement
 The major concerns surrounding the participatory budget program was focused on if it would end up favoring certain demographic and risk overspending on certain categories. 
 
 ## Approach 
-###### Exploratory Analysis 
+#### Exploratory Analysis 
  Graphs revolved around on focusing on category, demographic, and cost.
 
  Category - Vote share to funding share from 9 categories. Public space led both with 25.7% of votes, 22.5% of funding, 61 projects 
@@ -37,7 +37,7 @@ The major concerns surrounding the participatory budget program was focused on i
  
  Cost - Plotted projects by average cost against average votes with a trend line. Costs of the project didn't drastically affect chance of its selection
 
- ###### Methods Used
+ #### Methods Used
  Proportionality Test: Each group's funding share to its vote share. Over 1 means over-funded relative to votes. Below 1 means under-funded.
 
  Discrepancy Analysis: For each demographic, calculated the gap between funding share and vote share with the actual outcome and the cost rule.
@@ -68,14 +68,14 @@ This Analysis focused on examining the factors that affect property listings in 
 
 <img width="500" height="400" alt="Real Estate-1" src="https://github.com/user-attachments/assets/1bf66851-e297-45c0-9b1c-70f442b48837" />
 
-###### Limitations
+##### Limitations
 1) Missing variables, doesn’t include year built or the neighborhoods
 2) Small market, most listings are for Mansfield Tx, results may not be relevant to other areas
 3) Snapshot only, data is only within a single timeframe and likely outdated
 ## Problem Statement 
 What factors affect the value of a property? How do we rank it based on how drastically it affects it?
 ## Approach 
-###### Exploratory analysis
+#### Exploratory analysis
 Main factors compared are:
 
 Location and price -  A geospatial scatter chart showed which maps the areas have larger, pricier properties, colored by price 
@@ -85,7 +85,7 @@ Type of sale and price - A bar graph with median price by type of sale,listing c
 Size and price - A scatter plot with a trend line showed price rising as square footage rises
 
 Bedrooms and price per sq ft - A bar graph colored by median price per sq ft showed darker shades for homes with more bedrooms, which are also larger
- ###### Methods Used
+ #### Methods Used
  Descriptive statistics: Medians and counts by category.
  Derived metric: Price per sq ft, to separate "bigger" from "pricier per unit of space."
  Trend line: A linear fit on size vs. price, used visually.
@@ -94,7 +94,7 @@ Bedrooms and price per sq ft - A bar graph colored by median price per sq ft sho
  ## Results and Impact
  
  #### Initial Question 1: What factor affect value?
-  ###### Essential Findings
+  ###### Essential Findings:
   1) Size is a clear price driver.Bigger homes list higher.
   2) The sales process affects value independently from the house's physical attributes. A buyer can pay less for a comparable property based on how it's sold.
   3) Bedrooms overlap with size aren't a seperate driver
@@ -107,7 +107,9 @@ Bedrooms and price per sq ft - A bar graph colored by median price per sq ft sho
 3) Location 
 4) Bedrooms
 
-#### Implications for Home Buyer Stakeholders
+#### Implications for Investors
+Target 3-5 bedroom homes, which are the most in demand and worth roughly $200k-$400k. Foreclosures are a possible entry point, but the data shows price, not condition or rehab cost, so returns can't be judged from this analysis alone.
+
 
 
 
