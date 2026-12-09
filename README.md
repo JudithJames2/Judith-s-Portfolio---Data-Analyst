@@ -73,8 +73,10 @@ This Analysis focused on examining the factors that affect property listings in 
 1) Missing variables, doesn’t include year built or the neighborhoods
 2) Small market, most listings are for Mansfield Tx, results may not be relevant to other areas
 3) Snapshot only, data is only within a single timeframe and likely outdated
+   
 ## Problem Statement 
 What factors affect the value of a property? How do we rank it based on how drastically it affects it?
+
 ## Approach 
 #### Exploratory analysis
 Main factors compared are:
@@ -119,6 +121,17 @@ This objective of this analysis was to see where  Millennials were in the job ma
 
 <img width="676" height="457" alt="Generational Job Gap" src="https://github.com/user-attachments/assets/a0ba101f-33c9-4e8b-9357-17e5034899c9" /> <img width="589" height="441" alt="Pattern of Job Change" src="https://github.com/user-attachments/assets/59fba135-454e-4612-9728-dbfd2c245785" />
 
+###### Data Source Snapshot
+<img width="500" height="400" alt="Employment" src="https://github.com/user-attachments/assets/b9263c77-3eca-4700-b91e-4156f60a1e07" />
+
+
+##### Limitations
+1) Only two years provided showing an incomplete timeframe
+2) Didn’t include a “Not in Labor Force” factor
+3) No feature including the job stage each generation is in
+
+## Problem Statement 
+How did the employment between Millennials and Boomers shift in the US between 2007 and 2013?
 
 
 
