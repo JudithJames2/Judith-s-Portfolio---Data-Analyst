@@ -35,8 +35,24 @@ The major concerns surrounding the participatory budget program was focused on i
  Demographic - Vote share across target groups where people with disabilities hold about 14%
  Cost - Plotted projects by average cost against average votes with a trend line. Costs of the project didn't drastically affect chance of its selection
 
- ##### Methods Used
- Proportionality Test:
+ ###### Methods Used
+ Proportionality Test: Each group's funding share to its vote share. Over 1 means over-funded relative to votes. Below 1 means under-funded.
+
+ Discrepancy Analysis: For each demographic, calculated the gap between funding share and vote share with the actual outcome and the cost rule.
+
+ Trend Line: Linear fit on cost vs. votes. 
+
+ ## Result and Impact
+
+ ##### Initial Question 1: Does approval voting skew outcomes?
+ ###### Essential Findings
+ 1) There weren't any skew when analyzing voter participation by target group, so there's no obvious demographic takeover for the vote.
+ 2) Funding followed votes closely for the top category, but not perfectly. Public transit is the most obvious case of a category getting more than its votes justify, which is the overspending risk.
+##### Initial Question 2: What policy change could help?
+###### Essential Findings
+1) A cost-based rule will shift about 1 point of funding toward youth, children and adults. It also pushed seniors and people with disabilities below their vote share, and eliminate about 4 high-cost, high-vote projects.
+2) The cost rule doesn't fix the problem. It just moves the imbalance to different groups.
+
 
 
 
