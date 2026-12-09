@@ -131,13 +131,46 @@ This objective of this analysis was to see where  Millennials were in the job ma
 3) No feature including the job stage each generation is in
 
 ## Problem Statement 
-How did the employment between Millennials and Boomers shift in the US between 2007 and 2013?
+How did the employment between Millennials and Boomers shift in the US between 2007 and 2013? 
+
+## Approach 
+#### Exploratory analysis
+The Data is categorized into:
+
+National level - Compared total job growth for each generation
+
+Metro level - A heat-map table of growth gaps, a scatter of Boomer vs. Millennial growth for every metro, and a dumbbell chart of 2007 vs. 2013 jobs in the largest metros
+
+State level - A filled map colored by average percent job change
+
+Occupation level - Bar charts of the jobs with the largest gains and losses, split by generation
+
+ #### Methods Used
+
+ LOD (Level of Detail) calculations: Used { FIXED [Generation] : SUM([Job Change]) } / { FIXED [Generation] : SUM([2007 Jobs]) } for national growth per generation and a similar FIXED [City] version for growth by metro.
+
+ Growth rate: Job change divided by 2007 jobs, which compares places and groups of very different sizes.
+
+ Growth gap: Millennial growth minus Boomer growth per metro, where a negative gap means Boomers grew more. This is how you found the 363 of 366 metros
+
+ Weighted vs. simple averages: Compared the true national rate (9.5% and 0.5%) against averages of metro rates (8.4% and 0.2%) and found the averages understate both. 
+
+ Correlation and trend line: Plotted Boomer vs. Millennial metro growth with a trend line and saw a correlation of  0.83. Outliers (oil and energy towns like Odessa and Midland) were identified visually.
+
+ ## Results and Impact
+ 
+ #### Initial Question : How did the employment between Millennials and Boomers shift in the US between 2007 and 2013? 
+  ###### Essential Findings
+
+1)Employment grew almost mostly on the Boomer side, with a generational job gap of about 1.7M jobs.
+2) The pattern of job growth for Boomers is nationwide, not driven by a few places.
+3) Millennial job opportunity varies sharply by metro, even though the national picture is flat.
+4) Millennial growth is limited in a few job industries, not spread across the economy.
+5) Current economic conditions drive job growth for both generations. Where the economy is strong, both gain, and the generational gap will narrow.
 
 
-
-
-
-
+#### Implications for Employers
+The Millennial labor supply is large relative to the jobs available to it, since Millennial employment barely grew. That favors employers that are hiring, but it also means Boomers are still holding a growing share of positions.Balancing the age mix of hiring teams helps widen the talent pool and diversify management.
 
 
 
