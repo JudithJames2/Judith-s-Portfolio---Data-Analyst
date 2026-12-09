@@ -32,7 +32,9 @@ The major concerns surrounding the participatory budget program was focused on i
  Graphs revolved around on focusing on category, demographic, and cost.
 
  Category - Vote share to funding share from 9 categories. Public space led both with 25.7% of votes, 22.5% of funding, 61 projects 
+ 
  Demographic - Vote share across target groups where people with disabilities hold about 14%
+ 
  Cost - Plotted projects by average cost against average votes with a trend line. Costs of the project didn't drastically affect chance of its selection
 
  ###### Methods Used
@@ -72,6 +74,43 @@ This Analysis focused on examining the factors that affect property listings in 
 3) Snapshot only, data is only within a single timeframe and likely outdated
 ## Problem Statement 
 What factors affect the value of a property? How do we rank it based on how drastically it affects it?
+## Approach 
+###### Exploratory analysis
+Main factors compared are:
+
+Location and price -  A geospatial scatter chart showed which maps the areas have larger, pricier properties, colored by price 
+
+Type of sale and price - A bar graph with median price by type of sale,listing counts on each bar
+
+Size and price - A scatter plot with a trend line showed price rising as square footage rises
+
+Bedrooms and price per sq ft - A bar graph colored by median price per sq ft showed darker shades for homes with more bedrooms, which are also larger
+ ###### Methods Used
+ Descriptive statistics: Medians and counts by category.
+ Derived metric: Price per sq ft, to separate "bigger" from "pricier per unit of space."
+ Trend line: A linear fit on size vs. price, used visually.
+ Cross-checking: Tieing the bedroom finding back to the size, since more bedrooms means larger homes.
+
+ ## Results and Impact
+ 
+ #### Initial Question 1: What factor affect value?
+  ###### Essential Findings
+  1) Size is a clear price driver.Bigger homes list higher.
+  2) The sales process affects value independently from the house's physical attributes. A buyer can pay less for a comparable property based on how it's sold.
+  3) Bedrooms overlap with size aren't a seperate driver
+  4) Realtor-listed properties are the most volatile, so averages for that variable can mislead.
+
+#### Initial Question 1:How do the factors rank?
+###### Essential Findings - Ranked
+1) Size - Strongest indicator
+2) Type of Sale
+3) Location 
+4) Bedrooms
+
+#### Implications for Home Buyer Stakeholders
+
+
+
 
 
 
