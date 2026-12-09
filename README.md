@@ -59,6 +59,7 @@ The major concerns surrounding the participatory budget program was focused on i
 The Ursynów data showcases that approval voting is reasonably fair across demographics but produces some modest skews
 
 # 2) Midterm Project - Examining the Real Estate Market in Northwestern Texas
+
 ## Project Overview
 This Analysis focused on examining the factors that affect property listings in the Mansfield area in Texas.
 
@@ -94,7 +95,7 @@ Bedrooms and price per sq ft - A bar graph colored by median price per sq ft sho
  ## Results and Impact
  
  #### Initial Question 1: What factor affect value?
-  ###### Essential Findings:
+  ###### Essential Findings
   1) Size is a clear price driver.Bigger homes list higher.
   2) The sales process affects value independently from the house's physical attributes. A buyer can pay less for a comparable property based on how it's sold.
   3) Bedrooms overlap with size aren't a seperate driver
@@ -109,6 +110,14 @@ Bedrooms and price per sq ft - A bar graph colored by median price per sq ft sho
 
 #### Implications for Investors
 Target 3-5 bedroom homes, which are the most in demand and worth roughly $200k-$400k. Foreclosures are a possible entry point, but the data shows price, not condition or rehab cost, so returns can't be judged from this analysis alone.
+
+# 3) Final Project - Employment Patterns by Generation
+
+## Project Overview
+
+This objective of this analysis was to see where  Millennials were in the job market in comparison to Baby Boomers. The final outcome was that Boomers added more jobs than Millennials over the period.
+
+<img width="676" height="457" alt="Generational Job Gap" src="https://github.com/user-attachments/assets/a0ba101f-33c9-4e8b-9357-17e5034899c9" /> <img width="589" height="441" alt="Pattern of Job Change" src="https://github.com/user-attachments/assets/59fba135-454e-4612-9728-dbfd2c245785" />
 
 
 
