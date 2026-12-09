@@ -56,6 +56,27 @@ The major concerns surrounding the participatory budget program was focused on i
 #### Implication and Bottom Line for Initial Richmond Stakeholder
 The Ursynów data showcases that approval voting is reasonably fair across demographics but produces some modest skews
 
+# 2) Midterm Project - Examining the Real Estate Market in Northwestern Texas
+## Project Overview
+This Analysis focused on examining the factors that affect property listings in the Mansfield area in Texas.
+
+<img width="516" height="483" alt="image" src="https://github.com/user-attachments/assets/c8c32946-5883-4283-806b-df95a04c5de2" />
+
+###### Data Source Snapshot
+
+<img width="500" height="400" alt="Real Estate-1" src="https://github.com/user-attachments/assets/1bf66851-e297-45c0-9b1c-70f442b48837" />
+
+###### Limitations
+1) Missing variables, doesn’t include year built or the neighborhoods
+2) Small market, most listings are for Mansfield Tx, results may not be relevant to other areas
+3) Snapshot only, data is only within a single timeframe and likely outdated
+## Problem Statement 
+What factors affect the value of a property? How do we rank it based on how drastically it affects it?
+
+
+
+
+
 
 
 
