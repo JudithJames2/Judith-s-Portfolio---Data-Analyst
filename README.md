@@ -44,14 +44,18 @@ The major concerns surrounding the participatory budget program was focused on i
 
  ## Result and Impact
 
- ##### Initial Question 1: Does approval voting skew outcomes?
+ #### Initial Question 1: Does approval voting skew outcomes?
  ###### Essential Findings
  1) There weren't any skew when analyzing voter participation by target group, so there's no obvious demographic takeover for the vote.
  2) Funding followed votes closely for the top category, but not perfectly. Public transit is the most obvious case of a category getting more than its votes justify, which is the overspending risk.
-##### Initial Question 2: What policy change could help?
+#### Initial Question 2: What policy change could help?
 ###### Essential Findings
 1) A cost-based rule will shift about 1 point of funding toward youth, children and adults. It also pushed seniors and people with disabilities below their vote share, and eliminate about 4 high-cost, high-vote projects.
 2) The cost rule doesn't fix the problem. It just moves the imbalance to different groups.
+
+#### Implication and Bottom Line for Initial Richmond Stakeholder
+The Ursynów data showcases that approval voting is reasonably fair across demographics but produces some modest skews
+
 
 
 
