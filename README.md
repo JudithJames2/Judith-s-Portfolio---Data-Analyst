@@ -11,6 +11,9 @@ Now let me showcase my analytical skills through some projects that I did!
 
 Here is the final recommendation slide which shows the most vital data I generated organized into a dashboard:
 
+https://github.com/JudithJames2/Judith-s-Portfolio---Data-Analyst/blob/e735313122b61ae89cd959ce47bb45b1b6bddf83/Richmond%20Case%20Study%20Dashboard.png
+
+
 
 
 
