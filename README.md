@@ -27,6 +27,17 @@ As you can tell from the slides the some limitations that show up include no dat
 ## Problem Statement
 The major concerns surrounding the participatory budget program was focused on if it would end up favoring certain demographic and risk overspending on certain categories. 
 
+## Approach 
+###### Exploratory Analysis 
+ Graphs revolved around on focusing on category, demographic, and cost.
+
+ Category - Vote share to funding share from 9 categories. Public space led both with 25.7% of votes, 22.5% of funding, 61 projects 
+ Demographic - Vote share across target groups where people with disabilities hold about 14%
+ Cost - Plotted projects by average cost against average votes with a trend line. Costs of the project didn't drastically affect chance of its selection
+
+ ##### Methods Used
+ Proportionality Test:
+
 
 
 
